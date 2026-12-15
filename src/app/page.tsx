@@ -46,7 +46,7 @@ const jsonLd = {
       givenName: "Liansangpuia",
       familyName: "Chhakchhuak",
       url: "https://puia.me",
-      email: "mailto:puia@puia.me",
+      email: "mailto:puia@whitewalls.in",
       description: "Human-Centred Design - Engineered with AI.",
     },
   ],
@@ -209,11 +209,11 @@ export default function Home() {
       <footer className={styles.footer} role="contentinfo">
         <Stroke className={styles.divider} />
         <a
-          href="mailto:puia@puia.me"
+          href="mailto:puia@whitewalls.in"
           className={styles.footerEmail}
           aria-label="Email Liansangpuia Chhakchhuak"
         >
-          puia@puia.me
+          puia@whitewalls.in
         </a>
         <span className={styles.footerCta}>Write anytime</span>
       </footer>
