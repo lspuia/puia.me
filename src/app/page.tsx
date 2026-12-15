@@ -1,6 +1,7 @@
 import Image from "next/image";
 import portrait from "./portrait.jpg";
 import styles from "./page.module.css";
+import { CurrentDate } from "./current-date";
 
 // A hand-drawn line, stretched to whatever width it is given
 function Stroke({ className }: { className: string }) {
@@ -52,23 +53,6 @@ const jsonLd = {
 };
 
 export default function Home() {
-  const now = new Date();
-  const months = [
-    "Jan",
-    "Feb",
-    "Mar",
-    "Apr",
-    "May",
-    "Jun",
-    "Jul",
-    "Aug",
-    "Sep",
-    "Oct",
-    "Nov",
-    "Dec",
-  ];
-  const dateString = `${months[now.getMonth()]} ${now.getFullYear()}`;
-
   return (
     <div className={styles.wrapper}>
       <script
@@ -204,9 +188,7 @@ export default function Home() {
 
       <header className={styles.header} role="banner">
         <span className={styles.headerBrand}>puia.me</span>
-        <time className={styles.headerDate} dateTime={now.toISOString()}>
-          {dateString}
-        </time>
+        <CurrentDate className={styles.headerDate} />
         <Stroke className={styles.divider} />
       </header>
 
