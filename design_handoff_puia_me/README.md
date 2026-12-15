@@ -1,7 +1,7 @@
 # Handoff: puia.me — Personal Single-Page Site
 
 ## Overview
-An ultra-minimal personal landing page for the domain **puia.me**, owned by **Puia Chhakchhuak**. Its only job: when someone receives an email from `puia@puia.me` and visits the domain, they see a beautiful, confident page confirming who Puia is. Name at display scale, one spare line of copy, an email link. No nav, no sections, no business content.
+An ultra-minimal personal landing page for the domain **puia.me**, owned by **Puia Chhakchhuak**. Its only job: when someone receives an email from `puia@whitewalls.in` and visits the domain, they see a beautiful, confident page confirming who Puia is. Name at display scale, one spare line of copy, an email link. No nav, no sections, no business content.
 
 Target implementation: **Next.js** (App Router recommended), built with Claude Code. This is a single static route (`/`) — no data fetching, no client state beyond CSS animations. It can be a pure Server Component with plain CSS.
 
@@ -39,7 +39,7 @@ Full-viewport, three-row column: header / hero (fills remaining space, content v
 
 **Footer** (bottom bar)
 - Mirror of header: flex space-between, baseline-aligned, `padding: 24px 40px`, `border-top: 2px solid var(--color-divider)`.
-- Left: `puia@puia.me` — `<a href="mailto:puia@puia.me">`, 15px, `letter-spacing: 0.06em`, `text-decoration: none`, color `#201e1d`, `border-bottom: 2px solid #ec3013; padding-bottom: 2px;` Hover: text color → `#ec3013`.
+- Left: `puia@whitewalls.in` — `<a href="mailto:puia@whitewalls.in">`, 15px, `letter-spacing: 0.06em`, `text-decoration: none`, color `#201e1d`, `border-bottom: 2px solid #ec3013; padding-bottom: 2px;` Hover: text color → `#ec3013`.
 - Right: `Write anytime` — 13px, uppercase, `letter-spacing: 0.08em`, color `#7d7979`.
 
 ## Interactions & Behavior
